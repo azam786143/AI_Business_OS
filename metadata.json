@@ -1,0 +1,8 @@
+{
+  "name": "AI Business OS",
+  "description": "A conversational business management system featuring automated voice/text parsing to synchronize inventory, invoices, financials, and CRM alerts.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
